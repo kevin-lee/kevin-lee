@@ -31,6 +31,10 @@ world problems.
 
 ### 🔭 My Personal Projects
 
+<a href="https://kevinly.dev" target="_blank"><img src="https://kevinly.dev/social-card.png" alt="Kevin's Coding Atelier" width="600" /></a>
+
+Explore them all in [Kevin's Coding Atelier](https://kevinly.dev) - an interactive portfolio of my personal projects.
+
 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Project                                                                                     | Description                                                  | Repo                                                                                                                                                                                                                                                                                   |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <a href="https://claude-proxymate.kevinly.dev" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://claude-proxymate.kevinly.dev/img/logo/claude-proxymate-icon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://claude-proxymate.kevinly.dev/img/logo/claude-proxymate-icon-light.svg"><img src="https://claude-proxymate.kevinly.dev/img/logo/claude-proxymate-icon-light.svg" height="110" /></picture></a>                                                                                | <a href="https://claude-proxymate.kevinly.dev" target="_blank">claude-proxymate</a>         | A proxy app to analyze Claude Code's live traffic            | <a href="https://github.com/kevin-lee/claude-proxymate"><picture><source media="(prefers-color-scheme: dark)" srcset="github-mark-white.svg"><source media="(prefers-color-scheme: light)" srcset="github-mark.svg"><img alt="Project Repository" src="github-mark.svg"></picture></a> |
@@ -58,6 +62,7 @@ These are all my personal projects. I do use Scala at work as well but none is
 publicly available.
 
 * Homepage: https://kevinlee.io
+* Kevin's Coding Atelier: https://kevinly.dev
 * Blog: https://blog.kevinlee.io
 * FP Scala Doc: https://2020-hindsight-scala.kevinly.dev
 
